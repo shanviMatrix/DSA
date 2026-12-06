@@ -5,6 +5,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0218-the-skyline-problem](https://github.com/shanviMatrix/DSA/tree/master/0218-the-skyline-problem) |
+| [0391-perfect-rectangle](https://github.com/shanviMatrix/DSA/tree/master/0391-perfect-rectangle) |
 | [0729-my-calendar-i](https://github.com/shanviMatrix/DSA/tree/master/0729-my-calendar-i) |
 | [0731-my-calendar-ii](https://github.com/shanviMatrix/DSA/tree/master/0731-my-calendar-ii) |
 | [1094-car-pooling](https://github.com/shanviMatrix/DSA/tree/master/1094-car-pooling) |
@@ -62,6 +63,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0218-the-skyline-problem](https://github.com/shanviMatrix/DSA/tree/master/0218-the-skyline-problem) |
+| [0391-perfect-rectangle](https://github.com/shanviMatrix/DSA/tree/master/0391-perfect-rectangle) |
 | [1851-minimum-interval-to-include-each-query](https://github.com/shanviMatrix/DSA/tree/master/1851-minimum-interval-to-include-each-query) |
 ## Divide and Conquer
 |  |
@@ -71,4 +73,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0218-the-skyline-problem](https://github.com/shanviMatrix/DSA/tree/master/0218-the-skyline-problem) |
+## Hash Table
+|  |
+| ------- |
+| [0391-perfect-rectangle](https://github.com/shanviMatrix/DSA/tree/master/0391-perfect-rectangle) |
+## Math
+|  |
+| ------- |
+| [0391-perfect-rectangle](https://github.com/shanviMatrix/DSA/tree/master/0391-perfect-rectangle) |
+## Geometry
+|  |
+| ------- |
+| [0391-perfect-rectangle](https://github.com/shanviMatrix/DSA/tree/master/0391-perfect-rectangle) |
 <!---LeetCode Topics End-->
