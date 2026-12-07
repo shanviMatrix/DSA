@@ -20,6 +20,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Design
 |  |
 | ------- |
+| [0715-range-module](https://github.com/shanviMatrix/DSA/tree/master/0715-range-module) |
 | [0729-my-calendar-i](https://github.com/shanviMatrix/DSA/tree/master/0729-my-calendar-i) |
 | [0731-my-calendar-ii](https://github.com/shanviMatrix/DSA/tree/master/0731-my-calendar-ii) |
 | [0732-my-calendar-iii](https://github.com/shanviMatrix/DSA/tree/master/0732-my-calendar-iii) |
@@ -27,6 +28,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0218-the-skyline-problem](https://github.com/shanviMatrix/DSA/tree/master/0218-the-skyline-problem) |
+| [0715-range-module](https://github.com/shanviMatrix/DSA/tree/master/0715-range-module) |
 | [0729-my-calendar-i](https://github.com/shanviMatrix/DSA/tree/master/0729-my-calendar-i) |
 | [0731-my-calendar-ii](https://github.com/shanviMatrix/DSA/tree/master/0731-my-calendar-ii) |
 | [0732-my-calendar-iii](https://github.com/shanviMatrix/DSA/tree/master/0732-my-calendar-iii) |
@@ -34,6 +36,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0218-the-skyline-problem](https://github.com/shanviMatrix/DSA/tree/master/0218-the-skyline-problem) |
+| [0715-range-module](https://github.com/shanviMatrix/DSA/tree/master/0715-range-module) |
 | [0729-my-calendar-i](https://github.com/shanviMatrix/DSA/tree/master/0729-my-calendar-i) |
 | [0731-my-calendar-ii](https://github.com/shanviMatrix/DSA/tree/master/0731-my-calendar-ii) |
 | [0732-my-calendar-iii](https://github.com/shanviMatrix/DSA/tree/master/0732-my-calendar-iii) |
