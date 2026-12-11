@@ -4,6 +4,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0152-maximum-product-subarray](https://github.com/shanviMatrix/DSA/tree/master/0152-maximum-product-subarray) |
 | [0218-the-skyline-problem](https://github.com/shanviMatrix/DSA/tree/master/0218-the-skyline-problem) |
 | [0391-perfect-rectangle](https://github.com/shanviMatrix/DSA/tree/master/0391-perfect-rectangle) |
 | [0729-my-calendar-i](https://github.com/shanviMatrix/DSA/tree/master/0729-my-calendar-i) |
@@ -96,4 +97,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0091-decode-ways](https://github.com/shanviMatrix/DSA/tree/master/0091-decode-ways) |
+| [0152-maximum-product-subarray](https://github.com/shanviMatrix/DSA/tree/master/0152-maximum-product-subarray) |
 <!---LeetCode Topics End-->
