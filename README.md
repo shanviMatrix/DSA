@@ -88,4 +88,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0391-perfect-rectangle](https://github.com/shanviMatrix/DSA/tree/master/0391-perfect-rectangle) |
+## String
+|  |
+| ------- |
+| [0091-decode-ways](https://github.com/shanviMatrix/DSA/tree/master/0091-decode-ways) |
+## Dynamic Programming
+|  |
+| ------- |
+| [0091-decode-ways](https://github.com/shanviMatrix/DSA/tree/master/0091-decode-ways) |
 <!---LeetCode Topics End-->
